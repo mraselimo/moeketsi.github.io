@@ -52,7 +52,7 @@ title: Home
 <div id='bio' class='pure-u-1 pure-u-md-22-24' markdown='1'>
 
 I am a <span class='color-medium-accent'>Lecturer</span> in the Department of
-Computer Science at the [University of Cape Town](https://www.uct.ac.za/)(UCT),
+Computer Science at the [University of Cape Town (UCT)](https://www.uct.ac.za/),
 South Africa.
 
 Before UCT, I was a <span class='color-medium-accent'>Postdoctoral Researcher</span>
