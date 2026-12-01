@@ -53,10 +53,16 @@ title: Home
 
 I am a <span class='color-medium-accent'>Lecturer</span> in the Department of
 Computer Science at the [University of Cape Town](https://www.uct.ac.za/),
-South Africa 🇿🇦.
+South Africa.
+
+Before joining UCT, I was a <span class='color-medium-accent'>Postdoctoral Researcher</span>
+working on Program Analysis and Testing with the [Software Engineering
+Research Group](https://www.informatik.hu-berlin.de/de/forschung/gebiete/se/)
+at [Humboldt-Universität zu Berlin][HU] under the mentorship of
+[Prof. Dr. Lars Grunske](https://www.informatik.hu-berlin.de/de/Members/lars-grunske).
 
 Before that, I earned a <span class='color-medium-accent'>Ph.D.</span> in [Computer Science][CS@SU] 
-at [Stellenbosch University][SU], South Africa 🇿🇦 in 2023 under the 
+at [Stellenbosch University][SU], South Africa in 2023 under the 
 supervision of [Prof. Bernd Fischer](https://bfischer.pages.cs.sun.ac.za/).
 
 I am mostly interested in automated methods and developing tools that 
