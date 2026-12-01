@@ -52,10 +52,10 @@ title: Home
 <div id='bio' class='pure-u-1 pure-u-md-22-24' markdown='1'>
 
 I am a <span class='color-medium-accent'>Lecturer</span> in the Department of
-Computer Science at the [University of Cape Town](https://www.uct.ac.za/),
+Computer Science at the [University of Cape Town](https://www.uct.ac.za/)(UCT),
 South Africa.
 
-Before joining UCT, I was a <span class='color-medium-accent'>Postdoctoral Researcher</span>
+Before UCT, I was a <span class='color-medium-accent'>Postdoctoral Researcher</span>
 working on Program Analysis and Testing with the [Software Engineering
 Research Group](https://www.informatik.hu-berlin.de/de/forschung/gebiete/se/)
 at [Humboldt-Universität zu Berlin][HU] under the mentorship of
