@@ -27,7 +27,7 @@ title: Home
 #### <i class='far fa-fw fa-sm fa-paper-plane'></i> Contact Me
 
 <p class='indented' markdown='1'>
-  <em>Office</em>:&nbsp; [John von Neumann Haus][Office], Berlin, Germany
+  <em>Office</em>:&nbsp; [Room 314, Computer Science Building][Office], Cape Town, South Africa
   <br>
   <em>Email (Work)</em>:&nbsp; moeketsi.raselimo <i class='fas fa-fw fa-sm fa-at'></i> uct &bull; ac &bull; za
 </p>
