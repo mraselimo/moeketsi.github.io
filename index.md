@@ -29,7 +29,7 @@ title: Home
 <p class='indented' markdown='1'>
   <em>Office</em>:&nbsp; [John von Neumann Haus][Office], Berlin, Germany
   <br>
-  <em>Email (Work)</em>:&nbsp; raselimm <i class='fas fa-fw fa-sm fa-at'></i> hu-berlin &bull; de
+  <em>Email (Work)</em>:&nbsp; moeketsi.raselimo <i class='fas fa-fw fa-sm fa-at'></i> uct &bull; ac &bull; za
 </p>
 
 #### <i class='fas fa-fw fa-sm fa-glasses'></i> Technical Expertise
